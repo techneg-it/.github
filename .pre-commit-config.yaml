@@ -7,7 +7,7 @@ repos:
     hooks:
       - id: check-json-in-config
         name: Check Renovate presets are listed in pre-commit-config.yaml
-        entry: .pre-commit-hooks/check-json-in-config.py
+        entry: .cicd/hooks/check-json-in-config.py
         language: python
         types: [json]
   - repo: https://github.com/biomejs/pre-commit

@@ -2,7 +2,7 @@
 import sys
 import pathlib
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 CONFIG_FILE = ROOT / ".pre-commit-config.yaml"
 
 
